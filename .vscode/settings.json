@@ -1,0 +1,8 @@
+{
+    "polacode.transparentBackground": true,
+    "cmake.debugConfig": {
+        "args": [
+            "../tests/postprocess_test/test_bloom.xml"
+        ]
+    }
+}

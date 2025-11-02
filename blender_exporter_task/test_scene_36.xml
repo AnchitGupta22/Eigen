@@ -1,0 +1,162 @@
+<scene id="scene">
+  <camera type="perspective">
+    <integer name="width" value="1920"/>
+    <integer name="height" value="1080"/>
+    <float name="fov" value="70.398"/>
+    <string name="fovAxis" value="x"/>
+    <transform>
+      <matrix value="0.87721,0.19864,-0.43708,4.6789,  0.4801,-0.36295,0.79861,-9.5158,  4.272e-08,-0.91039,-0.41375,4.9783,  0,0,0,1"/>
+    </transform>
+  </camera>
+  <light type="point" position="-2,-6.0245,10.564" power="2500,2500,2500"/>
+  <instance>
+    <bsdf type="principled">
+      <texture name="baseColor" type="constant" value="0.80034,0.18259,0.16218"/>
+      <texture name="roughness" type="constant" value="0.29245"/>
+      <texture name="metallic" type="constant" value="0"/>
+      <texture name="specular" type="constant" value="0"/>
+    </bsdf>
+    <shape type="mesh" filename="meshes/Suzanne.ply"/>
+    <transform>
+      <matrix value="1,0,0,-4,  0,1,0,0,  0,0,1,1,  0,0,0,1"/>
+    </transform>
+  </instance>
+  <instance>
+    <bsdf type="principled">
+      <texture name="baseColor" type="constant" value="0.091872,0.11883,0.80112"/>
+      <texture name="roughness" type="constant" value="0.40477"/>
+      <texture name="metallic" type="constant" value="0.92075"/>
+      <texture name="specular" type="constant" value="0"/>
+    </bsdf>
+    <shape type="mesh" filename="meshes/Suzanne.001.ply"/>
+    <transform>
+      <matrix value="1,0,0,4,  0,1,0,0,  0,0,1,1,  0,0,0,1"/>
+    </transform>
+  </instance>
+  <instance>
+    <bsdf type="principled">
+      <texture name="baseColor" type="constant" value="0.27536,0.80084,0.11164"/>
+      <texture name="roughness" type="constant" value="0.5"/>
+      <texture name="metallic" type="constant" value="0"/>
+      <texture name="specular" type="constant" value="1"/>
+    </bsdf>
+    <shape type="mesh" filename="meshes/Suzanne.002.ply"/>
+    <transform>
+      <matrix value="1,0,0,0,  0,1,0,0,  0,0,1,1,  0,0,0,1"/>
+    </transform>
+  </instance>
+  <instance>
+    <bsdf type="principled">
+      <texture name="baseColor" type="constant" value="0.8013,0.75085,0.66034"/>
+      <texture name="roughness" type="constant" value="0.5"/>
+      <texture name="metallic" type="constant" value="0"/>
+      <texture name="specular" type="constant" value="0.5"/>
+    </bsdf>
+    <shape type="mesh" filename="meshes/Plane.001.ply"/>
+    <transform>
+      <matrix value="40,0,0,-11.43,  0,15,0,7.43,  0,0,1,-0.072,  0,0,0,1"/>
+    </transform>
+  </instance>
+  <instance>
+    <bsdf type="principled">
+      <texture name="baseColor" type="constant" value="0.80131,0.59724,0.26556"/>
+      <texture name="roughness" type="constant" value="0.53269"/>
+      <texture name="metallic" type="constant" value="0"/>
+      <texture name="specular" type="constant" value="0.5"/>
+    </bsdf>
+    <emission type="lambertian">
+      <texture name="emission" type="constant" value="0.6,0.44535,0.073499"/>
+    </emission>
+    <shape type="mesh" filename="meshes/Suzanne.003.ply"/>
+    <transform>
+      <matrix value="1,0,0,-8,  0,1,0,0,  0,0,1,1,  0,0,0,1"/>
+    </transform>
+  </instance>
+  <instance>
+    <bsdf id="Material_006" type="principled">
+      <texture name="baseColor" type="constant" value="0,0,0"/>
+      <texture name="roughness" type="constant" value="0.5"/>
+      <texture name="metallic" type="constant" value="0"/>
+      <texture name="specular" type="constant" value="0.5"/>
+    </bsdf>
+    <shape id="Metallic" type="mesh" filename="meshes/Metallic.ply"/>
+    <transform>
+      <matrix value="1,0,0,2.5,  0,1,0,-2,  0,0,1,0,  0,0,0,1"/>
+    </transform>
+  </instance>
+  <instance>
+    <ref id="Material_006"/>
+    <ref id="Metallic"/>
+    <transform>
+      <matrix value="1,0,0,2.5,  0,1,0,-2,  0,0,1,0,  0,0,0,1"/>
+    </transform>
+  </instance>
+  <instance>
+    <bsdf id="Material_007" type="principled">
+      <texture name="baseColor" type="constant" value="0,0,0"/>
+      <texture name="roughness" type="constant" value="0.5"/>
+      <texture name="metallic" type="constant" value="0"/>
+      <texture name="specular" type="constant" value="0.5"/>
+    </bsdf>
+    <shape id="Metallic_002" type="mesh" filename="meshes/Metallic.002.ply"/>
+    <transform>
+      <matrix value="1,0,0,-1.5,  0,1,0,-2,  0,0,1,0,  0,0,0,1"/>
+    </transform>
+  </instance>
+  <instance>
+    <ref id="Material_007"/>
+    <ref id="Metallic_002"/>
+    <transform>
+      <matrix value="1,0,0,-1.5,  0,1,0,-2,  0,0,1,0,  0,0,0,1"/>
+    </transform>
+  </instance>
+  <instance>
+    <bsdf id="Material_008" type="principled">
+      <texture name="baseColor" type="constant" value="0,0,0"/>
+      <texture name="roughness" type="constant" value="0.5"/>
+      <texture name="metallic" type="constant" value="0"/>
+      <texture name="specular" type="constant" value="0.5"/>
+    </bsdf>
+    <shape id="Metallic_003" type="mesh" filename="meshes/Metallic.003.ply"/>
+    <transform>
+      <matrix value="1,0,0,-5.5,  0,1,0,-2,  0,0,1,0,  0,0,0,1"/>
+    </transform>
+  </instance>
+  <instance>
+    <ref id="Material_008"/>
+    <ref id="Metallic_003"/>
+    <transform>
+      <matrix value="1,0,0,-5.5,  0,1,0,-2,  0,0,1,0,  0,0,0,1"/>
+    </transform>
+  </instance>
+  <instance>
+    <bsdf id="Material_009" type="principled">
+      <texture name="baseColor" type="constant" value="0,0,0"/>
+      <texture name="roughness" type="constant" value="0.5"/>
+      <texture name="metallic" type="constant" value="0"/>
+      <texture name="specular" type="constant" value="0.5"/>
+    </bsdf>
+    <shape id="Metallic_004" type="mesh" filename="meshes/Metallic.004.ply"/>
+    <transform>
+      <matrix value="1,0,0,-9.5,  0,1,0,-2,  0,0,1,0,  0,0,0,1"/>
+    </transform>
+  </instance>
+  <instance>
+    <ref id="Material_009"/>
+    <ref id="Metallic_004"/>
+    <transform>
+      <matrix value="1,0,0,-9.5,  0,1,0,-2,  0,0,1,0,  0,0,0,1"/>
+    </transform>
+  </instance>
+  <light type="envmap">
+    <texture type="constant" value="0.050876,0.050876,0.050876"/>
+    <transform>
+      <matrix value="1,0,0,0,  0,0,1,0,  0,-1,0,0,  0,0,0,1"/>
+    </transform>
+  </light>
+</scene>
+<integrator type="pathtracer" depth="12" nee="true" mis="true">
+  <ref id="scene"/>
+  <image id="test_scene_36"/>
+  <sampler type="independent" count="400"/>
+</integrator>
